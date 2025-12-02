@@ -28,6 +28,8 @@ export class IssuesService {
 
   showIssuesByState(state: State) {
     this.selectedState.set(state);
+
+    // this.labelsQuery.refetch()
   }
 
   toggleLabel(label: string) {
